@@ -66,6 +66,7 @@ const salaryRoleData = Object.entries(salaryByRole).map(
   return (
     <div>
       <h2 className="page-title">Welcome to the Admin Dashboard</h2>
+
       <section className="stats-grid">
         <StatsCard
           label="Total Users"
